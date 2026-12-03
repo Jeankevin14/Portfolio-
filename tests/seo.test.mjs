@@ -59,11 +59,12 @@ test('Google Search Console verification file is present', () => {
 
 test('every page has a site icon Google can read', () => {
   // Google ignores icons written inline as data: links, and needs a size that is a multiple of 48px.
-  for (const f of ['favicon.ico', 'favicon-48.png', 'icon-192.png', 'apple-touch-icon.png']) assert.ok(exists(f), `${f} is missing`);
+  for (const f of ['favicon.ico', 'favicon-48.png', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'site.webmanifest']) assert.ok(exists(f), `${f} is missing`);
   for (const page of htmlPages()) {
     const html = read(page);
     assert.ok(html.includes('<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">'), `${rel(page)}: missing the 48px icon link`);
     assert.doesNotMatch(html, /<link rel="icon" href="data:/, `${rel(page)}: inline data: icons are not read by Google`);
+    assert.ok(html.includes('<link rel="manifest" href="/site.webmanifest">'), `${rel(page)}: missing the app manifest link (sharp icon when installed as an app)`);
   }
 });
 

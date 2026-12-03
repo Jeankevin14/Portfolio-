@@ -3,6 +3,14 @@
 All notable changes to this website. Newest first.
 Versions follow `vMAJOR.MINOR.PATCH` (see docs/deployment.md).
 
+## [1.3.2] - 2026-12-03
+### Added
+- GoLocal Wheels teaser links to golocalwheels.com.
+- Sharp 512px app icon (`icon-512.png`) and an app manifest (`site.webmanifest`), so the icon is clear when the site is added to the Dock or a phone home screen.
+
+### Changed
+- Site icon is sharper and slightly zoomed out.
+
 ## [1.3.1] - 2026-11-26
 ### Changed
 - Site icon is now my photo (maroon shirt), as real image files (`favicon.ico`, `favicon-48.png`, `icon-192.png`, `apple-touch-icon.png`) that Google can read. Google showed a plain globe before.
