@@ -281,6 +281,9 @@
   .teaser .iso:hover .logo,.teaser .iso:focus-within .logo,.teaser .iso.show .logo{filter:none;transform:scale(1)}
   .teaser .iso > small{z-index:2;background:#16171B;color:#fff;border-color:#444}
   .teaser .iso:hover > small,.teaser .iso.show > small{opacity:0}
+  .teaser .soon-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
+  .teaser .visit{color:var(--signal-ink);font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+  .teaser .visit:hover{color:var(--ink)}
   .teaser .soon{display:inline-flex;align-items:center;gap:10px;padding:10px 18px 10px 14px;background:var(--ink);color:var(--paper);border:1.5px solid var(--ink);box-shadow:4px 4px 0 #E8A030;font-weight:700;font-size:15px}
   .teaser .soon i{position:relative;width:10px;height:10px;border-radius:50%;background:#E8A030}
   .teaser .soon i::after{content:"";position:absolute;inset:0;border-radius:50%;background:#E8A030;animation:ping 1.6s cubic-bezier(0,0,.2,1) infinite}
@@ -817,7 +820,7 @@ $('#projects').insertAdjacentHTML('beforeend', `
           <p>Every morning, local shops wait for customers who can't find them.</p>
           <p>Something is coming to change that.</p>
         </div>
-        <div><span class="soon"><i aria-hidden="true"></i><b>Launching soon</b></span></div>
+        <div class="soon-row"><span class="soon"><i aria-hidden="true"></i><b>Launching soon</b></span><a class="visit" href="https://golocalwheels.com" target="_blank" rel="noopener">Visit golocalwheels.com</a></div>
       </div>
     </div>
   </div>`);
